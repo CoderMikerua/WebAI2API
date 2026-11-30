@@ -313,3 +313,11 @@ curl "http://localhost:3000/v1/cookies?name=browser_default&domain=lmarena.ai" \
 ---
 
 **感谢 LMArena、Gemini 等网站提供 AI 服务!** 🎉
+
+
+## Contributing
+All contributions are welcome.
+Please search open issues before creating a new one.
+Keep pull requests small and focused.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
